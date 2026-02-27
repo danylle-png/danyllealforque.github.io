@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Danylle Alforque | Portfolio</title>
+</head>
+<body>
+    <h1>Hello, I'm Danylle 👋</h1>
+    <p>BS Information Technology Student</p>
+
+    <h2>Projects</h2>
+    <ul>
+        <li>Java Hierarchical Inheritance Project</li>
+        <li>Python Discrete Mathematics Toolkit</li>
+    </ul>
+
+    <h2>Skills</h2>
+    <p>Java, Python, Google Workspace, Microsoft Office, Canva</p>
+
+    <h2>Contact</h2>
+    <p>Email: youremail@gmail.com</p>
+</body>
+</html>
